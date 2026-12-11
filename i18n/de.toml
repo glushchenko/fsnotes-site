@@ -14,3 +14,6 @@ download_ios_alt = 'Im App Store laden'
 error_eyebrow = 'Seite nicht gefunden'
 error_title = 'Diese Notiz existiert nicht.'
 error_message = 'Die Seite wurde möglicherweise verschoben, umbenannt oder gelöscht. Deine Notizen sind weiterhin genau dort, wo du sie abgelegt hast.'
+
+[nav_blog]
+other = "Blog"

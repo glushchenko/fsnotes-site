@@ -1,0 +1,20 @@
+{{ define "main" }}
+<hr>
+<main class="content blog">
+    <h1>{{ .Title }}</h1>
+    <div class="blog_intro">
+        <p>{{ .Description }}</p>
+        {{ with .OutputFormats.Get "RSS" }}
+            <a href="{{ .RelPermalink }}">Subscribe via RSS</a>
+        {{ end }}
+    </div>
+
+    {{ range .RegularPages.ByDate.Reverse }}
+        <article class="blog_entry">
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+            <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+            {{ with .Description }}<p>{{ . }}</p>{{ end }}
+        </article>
+    {{ end }}
+</main>
+{{ end }}

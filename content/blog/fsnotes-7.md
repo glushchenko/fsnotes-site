@@ -4,6 +4,7 @@ seo_title: "FSNotes 7 — Fast Markdown Notes for macOS and iOS"
 description: "See what is new in FSNotes 7: faster editing, improved search, local file links, Git commands, better navigation, and dozens of stability fixes."
 date: 2026-01-19T21:45:00+03:00
 draft: false
+aliases: ["/v7/"]
 ---
 
 <p>Hi, friends!</p>

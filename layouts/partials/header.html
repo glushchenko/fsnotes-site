@@ -17,6 +17,10 @@
 {{ if .Permalink }}
     <link rel="canonical" href="{{ .Permalink }}" />
 {{ end }}
+{{- $blog := hugo.Sites.Default.GetPage "/blog" -}}
+{{- with $blog.OutputFormats.Get "RSS" }}
+    <link rel="alternate" type="{{ .MediaType.Type }}" title="{{ $blog.Title }}" href="{{ .Permalink }}">
+{{- end }}
 {{ range .AllTranslations }}
     <link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}" />
 {{ end }}
@@ -31,7 +35,7 @@
     <link rel="manifest" href="/site.webmanifest">
     <meta name="msapplication-TileColor" content="#da532c">
     <meta name="theme-color" content="#ffffff">
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="{{ if and .IsPage (eq .Section "blog") }}article{{ else }}website{{ end }}">
     <meta property="og:site_name" content="FSNotes">
     <meta property="og:title" content="{{ $title }}">
     <meta property="og:description" content="{{ $description }}">
@@ -58,7 +62,7 @@
     </script>
 {{ end }}
     
-    <link rel="stylesheet" href="/css/site.css?v=18">
+    <link rel="stylesheet" href="/css/site.css?v=19">
     <script defer src="/js/lightbox.js?v=1"></script>
     <script defer src="/js/github-stars.js?v=1"></script>
 
@@ -98,6 +102,11 @@
             <li>
                 <a href="{{ "/faq/" | relLangURL }}">{{ T "nav_faq" }}</a>
             </li>
+            {{ with $blog }}
+            <li>
+                <a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ T "nav_blog" }}</a>
+            </li>
+            {{ end }}
         </ul>
 
         {{ if .IsTranslated }}

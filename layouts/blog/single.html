@@ -1,0 +1,13 @@
+{{ define "main" }}
+<hr>
+<main class="blog">
+    <article class="content">
+        <div class="blog_post_meta">
+            <a href="{{ .CurrentSection.RelPermalink }}">← All posts</a>
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        </div>
+        <h1>{{ .Title }}</h1>
+        {{ .Content }}
+    </article>
+</main>
+{{ end }}
