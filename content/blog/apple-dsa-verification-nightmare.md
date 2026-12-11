@@ -17,9 +17,11 @@ Their first response is a standard template:
 > If your bank is unable to locate your payment after 30 days, please advise at that time.
 > We will not provide MT103’s for international wire payments until after 30 days.
 
-The second response wasn't particularly helpful either.
+The second response wasn't helpful either. I contacted financial support on November 5 and received a reply on December 9, 34 days after my initial request. 0_o. The entire response was just one line:
 
-I contacted financial support on November 5 and received a response on December 9, 34 days after my initial request. 0_o. The entire response was essentially one line: "According to confirmation from Apple's bank, $XX was credited to the beneficiary a week ago."
+> According to confirmation from Apple’s bank, $XX was credited to the beneficiary a week ago.
+
+Don't expect prompt communication.  
 
 The second mistake:
 
@@ -31,7 +33,9 @@ Instead, I ended up with another problem on top of the missing payments — my a
 
 [Michael Tsai](https://mjtsai.com/blog/2026/11/18/eu-trader-status-psa/) covered a similar situation, as did other developers on [Reddit](https://www.reddit.com/r/iOSProgramming/s/HZeih7adUE).
 
-On November 30, I received a standard notification confirming successful DSA verification. FSNotes had been unavailable in European App Stores for about two weeks. Two weeks without sales, without communication from support, and with plenty of stress.
+On November 30, I received a standard notification confirming successful DSA verification. What if the documents weren't accepted?
+
+FSNotes had been unavailable in European App Stores for about two weeks. Two weeks without sales, without communication from support, and with plenty of stress.
 
 It hurts. If your apps are actively generating sales, don't even think about it. Things might change in the future, but right now, the US and the EU are at each other's throats.
 
