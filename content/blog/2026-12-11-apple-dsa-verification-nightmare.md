@@ -1,12 +1,16 @@
 ---
 title: "Two Weeks Out of the EU App Store: Lessons Learned"
-seo_title: "Apple App Store EU Removal: DSA Verification and Payment Delays"
-description: "Why Apple removed FSNotes from the EU App Store for two weeks. Lessons learned about DSA trader verification, delayed payments, and Apple Developer Support."
 date: 2026-12-11
+slug: apple-dsa-verification-nightmare
 draft: false
+aliases: ["/blog/apple-dsa-verification-nightmare/", "/blog/2026-12-11-apple-dsa-verification-nightmare/"]
 ---
 
 A few weeks ago, I published an [open letter to Apple](https://github.com/glushchenko/fsnotes/discussions/2056) describing the disappearance of FSNotes from European App Stores and issues with receiving payments.
+
+I want to summarize the mistakes I've made—mistakes you may already be aware of, but which struck me as odd.
+
+<!--more-->
 
 So, here's the first mistake I made:
 

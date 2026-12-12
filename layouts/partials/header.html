@@ -5,6 +5,11 @@
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     {{- $defaultDescription := .Site.Params.description -}}
     {{- $description := .Params.description | default $defaultDescription -}}
+    {{- if and .IsPage (eq .Section "blog") -}}
+        {{- with .Summary -}}
+            {{- $description = replaceRE `\s+` " " (plainify .) | strings.TrimSpace -}}
+        {{- end -}}
+    {{- end -}}
     {{- $title := printf "%s | FSNotes" .Title -}}
     {{- if .IsHome -}}
         {{- $title = T "home_seo_title" -}}

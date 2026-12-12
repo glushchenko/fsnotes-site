@@ -32,5 +32,11 @@ disableKinds = ['taxonomy', 'term']
 [markup.goldmark.renderer]
 unsafe = true # Allow HTML in md files
 
+[frontmatter]
+date = ['date', ':filename', ':default']
+
+[permalinks.page]
+blog = '/blog/:year/:month/:day/:slugorcontentbasename/'
+
 [minify]
 disableXML = true
