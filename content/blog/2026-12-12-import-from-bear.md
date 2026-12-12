@@ -1,6 +1,6 @@
 ---
-title: "How to Move Your Notes from Bear to FSNotes"
-description: "Move your notes from Bear to FSNotes on Mac, keep your attachments, and check your tags and links after importing."
+title: "How to Import Notes from Bear to FSNotes on Mac"
+description: "Learn how to migrate from Bear to FSNotes on Mac using Markdown or TextBundle, preserving your notes, images, attachments, and tags."
 date: 2026-12-12
 slug: import-from-bear
 draft: false
@@ -35,3 +35,7 @@ You can also use Finder to copy the exported files directly into a folder FSNote
 - **Links between notes.** Try a few links written as `[[Note Title]]` and make sure you imported the notes they point to. A link starting with `bear://` still opens Bear. To link to the imported note in FSNotes, replace it with `[[Note Title]]` using the title of the imported note.  
 
 Keep your original notes in Bear until you’ve checked the import.
+
+## Why switch from Bear to FSNotes?
+
+FSNotes is a fast, local-first Markdown notes app for Mac and iPhone. Your notes are stored as regular files, giving you full control over your data. FSNotes supports Markdown, TextBundle, nested tags, and iCloud synchronization, without a recurring subscription.
