@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://fsnot.es/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>How to Move Your Notes from Bear to FSNotes</title>
+				<link>https://fsnot.es/blog/2026/12/12/import-from-bear/</link>
+				<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://fsnot.es/blog/2026/12/12/import-from-bear/</guid>
+				<description>&lt;p&gt;To move your notes from Bear to FSNotes on Mac, export them as &lt;strong&gt;TextBundle&lt;/strong&gt; files, then choose &lt;strong&gt;File → Import&lt;/strong&gt; in FSNotes. TextBundle keeps the Markdown text and its attachments in a single package. If your notes contain only text, you can export them as Markdown (.md). Both formats are available in the free version of Bear.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Two Weeks Out of the EU App Store: Lessons Learned</title>
 				<link>https://fsnot.es/blog/2026/12/11/apple-dsa-verification-nightmare/</link>
