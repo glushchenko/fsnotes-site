@@ -1,6 +1,5 @@
 ---
 title: "FAQ"
-seo_title: "FSNotes Help — Storage, Backups, Sync and Troubleshooting"
 description: "Answers about FSNotes file storage, missing notes, backups, startup problems, feature requests, and platform support."
 date: 2026-02-08T22:21:00+03:00
 lastmod: 2026-08-22T00:00:00+03:00
