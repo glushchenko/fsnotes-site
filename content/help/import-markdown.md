@@ -1,5 +1,6 @@
 ---
 title: "Import Markdown Files into FSNotes on Mac"
+linkTitle: "Markdown files"
 description: "Import Markdown and TextBundle files or add an existing folder of notes to FSNotes."
 date: 2026-12-14
 weight: 1

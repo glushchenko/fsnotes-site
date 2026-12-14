@@ -1,18 +1,27 @@
 ---
 title: "Import Evernote Notes into FSNotes on Mac"
+linkTitle: "From Evernote"
 description: "Export Evernote notebooks as ENEX, convert them to Markdown, and open the converted folder in FSNotes."
 date: 2026-12-14
 weight: 6
 ---
 
+Evernote exports notebooks as `.enex` files. Convert the export to Markdown with Yarle, a standalone Evernote converter, then open the converted folder in FSNotes.
+
 ## Export your notebooks
 
-In the Evernote desktop app, select a notebook or a group of notes and choose **Export** from the menu. Select **ENEX** and include the **Tags** attribute if you want it in the export. For a library with multiple notebooks, export each notebook to its own named file so you can identify the groups during conversion. [Evernote export guide](https://help.evernote.com/hc/en-us/articles/209005557-Export-Notes-and-Notebooks-as-ENEX-or-HTML)
+In the Evernote desktop app, open **Notebooks** and choose **••• → Export Notebook…** next to the notebook you want to move. Select **ENEX** and enable **Tags** if you want the export to include them. For multiple notebooks, name each export after its notebook. Evernote can split large exports into multiple files. Convert every file it creates. [Evernote export guide](https://help.evernote.com/hc/en-us/articles/209005557-Export-Notes-and-Notebooks-as-ENEX-or-HTML)
 
 ## Convert ENEX to Markdown
 
-1. Create a separate vault in Obsidian. Under **Settings → Community Plugins**, install and enable the official **Importer** plugin.
-2. Open **Importer**, select **Evernote (.enex)**, and choose the exported file. Review the preview, then complete the conversion. Repeat for the other notebooks. [Obsidian’s Evernote conversion guide](https://obsidian.md/help/import/evernote)
-3. In FSNotes, choose **File → Add External Folder…** and select the converted vault folder. Leave the generated folders and attachments in place.
+1. Download the macOS desktop version of [Yarle](https://github.com/akosbalasko/yarle/releases).
+2. Open Yarle and select your exported `.enex` files. Choose **StandardMD** as the output format and select an empty output folder.
+3. Run the conversion. Keep the generated Markdown files and attachment folders together. [Yarle documentation](https://github.com/akosbalasko/yarle)
 
-Check several imported notes with attachments and internal links. If a tag exists only in the converted note’s properties, add it as an inline hashtag such as `#work` in the note body to make it available to FSNotes’ inline tag scanner.
+## Open the converted notes in FSNotes
+
+1. In Finder, copy the entire output folder to the location where you want to keep your notes. Copying the folder as a whole preserves the paths to attachments. Choose a location inside iCloud Drive if you want the files there.
+2. In FSNotes, choose **File → Add External Folder…** and select the copy. FSNotes works with the files in that location.
+3. Open a few notes and check their images, attachments, and links to other notes.
+
+Check your links between notes and tags in the sidebar. If a tag exists only in the converted note’s properties, add it to the note body as an inline hashtag such as `#work` and make sure inline tags are enabled in FSNotes.

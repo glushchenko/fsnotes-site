@@ -1,5 +1,6 @@
 ---
 title: "Import an Obsidian Vault into FSNotes on Mac"
+linkTitle: "From Obsidian"
 description: "Open an existing Obsidian vault or a copy of it in FSNotes with its folders and attachments."
 date: 2026-12-14
 weight: 4

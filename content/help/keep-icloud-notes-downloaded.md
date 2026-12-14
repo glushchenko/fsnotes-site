@@ -1,5 +1,6 @@
 ---
 title: "Keep iCloud Drive Notes Downloaded on Mac, iPhone, and iPad"
+linkTitle: "Keep notes downloaded"
 description: "Use Keep Downloaded in Finder and Files to keep your FSNotes folder available offline."
 date: 2026-12-14
 topic: icloud

@@ -1,5 +1,6 @@
 ---
 title: "Import Notion Pages into FSNotes on Mac"
+linkTitle: "From Notion"
 description: "Export Notion pages as Markdown and keep their subfolders and attachments together."
 date: 2026-12-14
 weight: 5

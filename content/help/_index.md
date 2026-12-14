@@ -1,4 +1,7 @@
 ---
 title: "FSNotes Help"
-description: "Step-by-step guides for importing notes and attachments into FSNotes."
+seo_title: "FSNotes Help"
+description: "Learn how to import notes and attachments into FSNotes and keep your iCloud Drive notes available offline on Mac, iPhone, and iPad."
 ---
+
+Move your notes to FSNotes or keep your iCloud notes available offline.

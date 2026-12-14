@@ -1,5 +1,6 @@
 ---
 title: "How to Import Notes from Bear to FSNotes on Mac"
+linkTitle: "From Bear"
 description: "Learn how to migrate from Bear to FSNotes on Mac using Markdown or TextBundle, preserving your notes, images, attachments, and tags."
 date: 2026-12-12
 slug: import-from-bear

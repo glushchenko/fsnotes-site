@@ -2,11 +2,12 @@
 <hr>
 <main class="content">
     <h1>{{ .Title }}</h1>
+    {{ .Content }}
     <h2>Import notes</h2>
     <ul>
         {{ range where .RegularPages.ByWeight "Params.topic" "ne" "icloud" }}
         <li>
-            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
             <p>{{ .Description }}</p>
         </li>
         {{ end }}
@@ -16,7 +17,7 @@
     <ul>
         {{ range . }}
         <li>
-            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
             <p>{{ .Description }}</p>
         </li>
         {{ end }}
