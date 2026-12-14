@@ -84,7 +84,7 @@
 				<description>&lt;p&gt;FSNotes is a fast, native Markdown notes app for Mac built for people who want simple files instead of another proprietary notes database. It works directly with folders on your Mac, supports GitHub Flavored Markdown, and stays responsive across collections containing thousands of notes.&lt;/p&gt;&#xA;&lt;h2 id=&#34;your-notes-remain-ordinary-files&#34;&gt;Your notes remain ordinary files&lt;/h2&gt;&#xA;&lt;p&gt;Every note is stored in an open format you can inspect, copy, back up, and edit with other tools. You are not required to export your library before switching applications, and your writing remains readable even if FSNotes is not installed.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Frequently Asked Questions</title>
+				<title>FAQ</title>
 				<link>https://fsnot.es/faq/</link>
 				<pubDate>Sun, 08 Feb 2026 22:21:00 +0300</pubDate>
 				<guid>https://fsnot.es/faq/</guid>

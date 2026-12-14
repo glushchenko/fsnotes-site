@@ -13,6 +13,8 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     --content-width: 1120px;
     --reading-width: 820px;
+    --page-gutter: 24px;
+    --page-divider-space: 48px;
     --section-space: 72px;
     --radius: 14px;
 }
@@ -98,18 +100,18 @@ strong {
 }
 
 h1 {
-    font-size: clamp(42px, 6vw, 72px);
+    font-size: clamp(32px, 4.5vw, 46px);
     margin: 0 0 24px;
 }
 
 h2 {
-    font-size: clamp(30px, 4vw, 46px);
+    font-size: clamp(26px, 3.5vw, 38px);
     margin: 0 0 18px;
     text-align: center;
 }
 
 h3 {
-    font-size: 21px;
+    font-size: 20px;
     margin: 0 0 10px;
 }
 
@@ -137,6 +139,15 @@ header {
     padding: 32px 24px 30px;
     position: relative;
     text-align: center;
+}
+
+body > header:has(+ hr) {
+    padding-bottom: 0;
+}
+
+body > header + hr {
+    margin: var(--page-divider-space) auto;
+    width: calc(min(100%, var(--reading-width)) - 2 * var(--page-gutter));
 }
 
 .site_brand,
@@ -276,6 +287,7 @@ header {
 }
 
 .hero_copy h1 {
+    font-size: clamp(36px, 5vw, 56px);
     letter-spacing: -0.048em;
 }
 
@@ -294,8 +306,7 @@ header {
     margin: 28px 0 14px;
 }
 
-.hero_actions img,
-.footer_store_buttons img {
+.hero_actions img {
     display: block;
     height: 48px;
     width: auto;
@@ -515,19 +526,35 @@ header {
 }
 
 .site_footer {
-    border-top: 1px solid var(--color-border);
-    margin: 0;
-    padding: 56px 24px 40px;
-    text-align: center;
+    margin: 0 auto;
+    max-width: var(--reading-width);
+    padding: var(--page-divider-space) var(--page-gutter) 36px;
 }
 
 .site_footer_home {
+    border-top: 1px solid var(--color-border);
+    max-width: none;
     padding-bottom: 48px;
     padding-top: 48px;
+    text-align: center;
 }
 
-.site_footer h2 {
-    font-size: 28px;
+.footer_download {
+    align-items: center;
+    border-top: 1px solid var(--color-border);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    padding-top: var(--page-divider-space);
+}
+
+.footer_download h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+    text-align: start;
 }
 
 .footer_store_buttons {
@@ -535,13 +562,23 @@ header {
     flex-wrap: wrap;
     gap: 12px;
     justify-content: center;
-    margin: 24px 0 34px;
+}
+
+.footer_store_buttons a {
+    align-content: center;
+    border-radius: 7px;
+    min-height: 44px;
+}
+
+.footer_store_buttons img {
+    display: block;
+    height: 40px;
+    width: auto;
 }
 
 .footer_copyright {
-    color: var(--color-text);
-    font-size: 17px;
-    font-weight: 200;
+    color: var(--color-muted);
+    font-size: 14px;
     margin: 0;
 }
 
@@ -604,7 +641,6 @@ header {
 }
 
 .error_card h1 {
-    font-size: clamp(38px, 6vw, 58px);
     margin-bottom: 20px;
 }
 
@@ -625,24 +661,26 @@ header {
 .content {
     margin: 0 auto;
     max-width: var(--reading-width);
-    padding: 0 24px;
+    padding: 0 var(--page-gutter);
     width: 100%;
 }
 
+.content > p:last-child {
+    margin-bottom: 0;
+}
+
 .content > h1 {
-    font-size: clamp(38px, 5vw, 58px);
     margin-bottom: 38px;
     text-align: center;
 }
 
 .content h2 {
-    font-size: 32px;
+    font-size: clamp(22px, 3vw, 28px);
     margin: 52px 0 18px;
     text-align: left;
 }
 
 .content h3 {
-    font-size: 23px;
     margin: 38px 0 14px;
 }
 
@@ -810,10 +848,6 @@ header {
         padding: 52px 0;
     }
 
-    .hero_copy h1 {
-        font-size: 44px;
-    }
-
     .hero_lead,
     .section_intro {
         font-size: 18px;
@@ -844,6 +878,18 @@ header {
 }
 
 @media (max-width: 520px) {
+    :root {
+        --page-divider-space: 36px;
+    }
+
+    .site_footer:not(.site_footer_home) {
+        text-align: center;
+    }
+
+    .footer_download {
+        flex-direction: column;
+    }
+
     .navi {
         column-gap: 16px;
     }
@@ -857,18 +903,12 @@ header {
         padding-right: 20px;
     }
 
-    .hero_copy h1 {
-        font-size: 39px;
-    }
-
-    .hero_actions,
-    .footer_store_buttons {
+    .hero_actions {
         align-items: flex-start;
         flex-direction: column;
     }
 
-    .centered_actions,
-    .footer_store_buttons {
+    .centered_actions {
         align-items: center;
     }
 
@@ -907,10 +947,6 @@ header {
     }
 }
 
-.blog {
-    padding-bottom: var(--section-space);
-}
-
 .blog_intro {
     align-items: baseline;
     display: flex;
@@ -929,6 +965,10 @@ header {
     padding: 24px 0;
 }
 
+.blog_entry:last-child {
+    padding-bottom: 0;
+}
+
 .blog_intro {
     margin-bottom: 32px;
 }
@@ -940,7 +980,6 @@ header {
 }
 
 .blog_entry h2 {
-    font-size: clamp(24px, 4vw, 32px);
     margin: 6px 0 8px;
 }
 
