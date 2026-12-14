@@ -1,0 +1,27 @@
+{{ define "main" }}
+<hr>
+<main class="content">
+    <h1>{{ .Title }}</h1>
+    <h2>Import notes</h2>
+    <ul>
+        {{ range where .RegularPages.ByWeight "Params.topic" "ne" "icloud" }}
+        <li>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <p>{{ .Description }}</p>
+        </li>
+        {{ end }}
+    </ul>
+    {{ with where .RegularPages "Params.topic" "eq" "icloud" }}
+    <h2>iCloud Drive</h2>
+    <ul>
+        {{ range . }}
+        <li>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <p>{{ .Description }}</p>
+        </li>
+        {{ end }}
+    </ul>
+    {{ end }}
+    <p>For storage, sync, and troubleshooting, see the <a href="{{ "/faq/" | relLangURL }}">FAQ</a>.</p>
+</main>
+{{ end }}

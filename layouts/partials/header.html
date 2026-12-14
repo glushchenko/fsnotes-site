@@ -107,6 +107,11 @@
             <li>
                 <a href="{{ "/faq/" | relLangURL }}">{{ T "nav_faq" }}</a>
             </li>
+            {{ with .Site.GetPage "/help" }}
+            <li>
+                <a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>Help</a>
+            </li>
+            {{ end }}
             {{ with $blog }}
             <li>
                 <a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ T "nav_blog" }}</a>

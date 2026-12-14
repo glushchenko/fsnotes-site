@@ -3,12 +3,12 @@ title: "How to Import Notes from Bear to FSNotes on Mac"
 description: "Learn how to migrate from Bear to FSNotes on Mac using Markdown or TextBundle, preserving your notes, images, attachments, and tags."
 date: 2026-12-12
 slug: import-from-bear
+weight: 2
+aliases: ["/blog/2026/12/12/import-from-bear/"]
 draft: false
 ---
 
 To move your notes from Bear to FSNotes on Mac, export them as **TextBundle** files, then choose **File → Import** in FSNotes. TextBundle keeps the Markdown text and its attachments in a single package. If your notes contain only text, you can export them as Markdown (.md). Both formats are available in the free version of Bear.
-
-<!--more-->
 
 ## 1. Export your notes from Bear
 
