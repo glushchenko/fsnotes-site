@@ -13,7 +13,7 @@ In iCloud Drive, enable **Keep Downloaded** only for the **FSNotes** folder. Thi
 2. Locate the **FSNotes** folder inside iCloud Drive.
 3. Control-click **FSNotes** and choose **Keep Downloaded**. Finder shows the Keep Downloaded icon next to the folder. If the command already has a checkmark, it’s enabled. [Apple’s Finder instructions](https://support.apple.com/en-gb/guide/mac-help/mchl1a02d711/mac)
 
-![Reconstructed Finder window showing Keep Downloaded for the FSNotes folder in iCloud Drive.](/img/help/keep-downloaded-finder.jpg)
+![Finder window showing Keep Downloaded for the FSNotes folder in iCloud Drive.](/img/help/keep-downloaded-finder.jpg)
 
 ## On iPhone or iPad
 
@@ -21,7 +21,7 @@ In iCloud Drive, enable **Keep Downloaded** only for the **FSNotes** folder. Thi
 2. Locate the **FSNotes** folder inside iCloud Drive.
 3. Touch and hold **FSNotes**, then tap **Keep Downloaded**. Repeat on any other iPhone or iPad where you need offline access. [Apple’s Files guide](https://support.apple.com/guide/iphone/iphe9d46e90f/ios)
 
-<img class="image_wide" src="/img/help/keep-downloaded-files.jpg" alt="Reconstructed Files screen showing Keep Downloaded for the FSNotes folder in iCloud Drive.">
+<img class="image_wide" src="/img/help/keep-downloaded-files.jpg" alt="Files screen showing Keep Downloaded for the FSNotes folder in iCloud Drive.">
 
 ## Check that your notes open offline
 
