@@ -46,7 +46,3 @@ Wir lesen und berücksichtigen jedes Feedback, auch wenn eine persönliche Antwo
 Die aktuelle iPad-Version erhält keine speziell für das iPad entwickelten Funktionen wie vollständige Tastaturkurzbefehle oder Mehrfensterunterstützung. Die Entwicklung konzentriert sich derzeit auf macOS und iPhone.
 
 Die vorhandene iPad-Version bleibt im App Store verfügbar. Prüfen Sie bitte vor dem Kauf, ob ihr aktueller Funktionsumfang zu Ihren Anforderungen passt.
-
----
-
-Zuletzt aktualisiert: 22. August 2026

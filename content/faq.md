@@ -1,5 +1,5 @@
 ---
-title: "Frequently Asked Questions"
+title: "FAQ"
 seo_title: "FSNotes Help — Storage, Backups, Sync and Troubleshooting"
 description: "Answers about FSNotes file storage, missing notes, backups, startup problems, feature requests, and platform support."
 date: 2026-02-08T22:21:00+03:00
@@ -46,7 +46,3 @@ All feedback is read and considered, although a personal response may not always
 The current iPad build does not receive dedicated iPad features such as full keyboard-shortcut coverage or multi-window support. Development is currently focused on macOS and iPhone.
 
 The existing iPad build remains available in the App Store, but we recommend checking that its current capabilities meet your needs before purchasing.
-
----
-
-Last updated: August 22, 2026
